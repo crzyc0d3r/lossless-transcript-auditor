@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="936" viewBox="0 0 960 936" role="img" aria-labelledby="title description">
+  <title id="title">Transcript snapshots are reconciled with raw occurrences and a summary graph before two independent audits.</title>
+  <desc id="description">Match the shared transcript prefix, align the remaining occurrences and classify joins and retries. Keep uncertain copies marked. Store raw occurrences and the active projection alongside the SQLite summary graph. One audit checks coverage against the host snapshot. A second checks summary links against expanded occurrences.</desc>
+  <defs>
+    <style>
+      svg { --bg:#f8fafc; --frame:#cbd8e6; --fg:#152d48; --sub:#3b536b; --line:#59708b; --card:#fff; --end:#152d48; --on:#fff }
+      .green {color:#00786d} .blue {color:#2a5bc0} .amber {color:#b64d18} .violet {color:#6b51b8}
+      .neutral {color:var(--line)} .ink {color:var(--end)}
+      .page {fill:var(--bg)} .outline {stroke:var(--frame);stroke-width:2}
+      .line,.glyph {fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:3}
+      .return {stroke-dasharray:7 7}
+      .box {fill:var(--card);stroke:currentColor;stroke-opacity:.48;stroke-width:1.8}
+      .well {fill:currentColor;fill-opacity:.1}
+      text {font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;text-anchor:middle;font-weight:650;fill:var(--fg)}
+      .main,.title,.mini {letter-spacing:-.3px} .body {font-weight:400;fill:var(--sub)}
+      .tag,.mini {fill:currentColor} .ink .box {fill:var(--end);stroke:none}
+      .ink text {fill:var(--on)} .ink .well {fill:var(--on);fill-opacity:.13} .ink use {color:var(--on)}
+      @media (prefers-color-scheme:dark) {
+        svg {--bg:#101b2a; --frame:#334960; --fg:#f1f5fc; --sub:#c0cfe2; --line:#abbfd7; --card:#1a2b41; --end:#dceaff; --on:#10213a}
+        .green {color:#5ddccb} .blue {color:#94bbff} .amber {color:#ffaf7c} .violet {color:#c2affe}
+      }
+    </style>
+    <g id="doc" class="glyph"><path d="M10 4h19l9 9v31H10zM28 4v11h10M16 22h15M16 29h15M16 36h9"/></g>
+    <g id="join" class="glyph"><circle cx="10" cy="8" r="5"/><circle cx="24" cy="40" r="5"/><circle cx="38" cy="8" r="5"/><path d="M10 13c0 12 14 7 14 22m14-22c0 12-14 7-14 22"/></g>
+    <g id="search" class="glyph"><circle cx="20" cy="20" r="15"/><path d="M31 31l13 13M13 21l4 4 10-11"/></g>
+    <g id="db" class="glyph"><ellipse cx="24" cy="10" rx="17" ry="6"/><path d="M7 10v28c0 8 34 8 34 0V10M7 24c0 8 34 8 34 0"/></g>
+    <g id="list" class="glyph"><path d="m4 10 4 4 7-8m5 4h24M4 24l4 4 7-8m5 4h24M4 38l4 4 7-8m5 4h24"/></g>
+    <g id="graph" class="glyph"><path d="m12 13 13 11-14 12m14-12 11-15M25 24l12 11"/><circle cx="10" cy="11" r="6"/><circle cx="25" cy="24" r="6"/><circle cx="38" cy="8" r="5"/><circle cx="9" cy="38" r="5"/><circle cx="39" cy="37" r="6"/></g>
+    <g id="eye" class="glyph"><path d="M2 24Q24-8 46 24 24 56 2 24Z"/><circle cx="24" cy="24" r="8"/></g>
+    <g id="check" class="glyph"><circle cx="24" cy="24" r="20"/><path d="m14 24 7 7 14-15"/></g>
+  </defs>
+  <rect class="page outline" x="1" y="1" width="958" height="934" rx="24"/>
+  <g class="neutral"><path d="M480 115V149" class="line"/><path d="M474 145h12l-6 10Z" fill="currentColor"/></g>
+  <g class="neutral"><path d="M480 247V281" class="line"/><path d="M474 277h12l-6 10Z" fill="currentColor"/></g>
+  <g class="green"><path d="M480 379V388q0 10 -10 10H278q-10 0 -10 10V413" class="line"/><path d="M262 409h12l-6 10Z" fill="currentColor"/></g>
+  <g class="blue"><path d="M480 379V388q0 10 10 10H682q10 0 10 10V413" class="line"/><path d="M686 409h12l-6 10Z" fill="currentColor"/></g>
+  <g class="green"><path d="M268 511V520q0 10 10 10H470q10 0 10 10V545" class="line"/><path d="M474 541h12l-6 10Z" fill="currentColor"/></g>
+  <g class="blue"><path d="M692 511V520q0 10 -10 10H490q-10 0 -10 10V545" class="line"/><path d="M474 541h12l-6 10Z" fill="currentColor"/></g>
+  <g class="green"><path d="M480 643V652q0 10 -10 10H278q-10 0 -10 10V677" class="line"/><path d="M262 673h12l-6 10Z" fill="currentColor"/></g>
+  <g class="blue"><path d="M480 643V652q0 10 10 10H682q10 0 10 10V677" class="line"/><path d="M686 673h12l-6 10Z" fill="currentColor"/></g>
+  <g class="green"><path d="M268 799V808q0 10 10 10H470q10 0 10 10V833" class="line"/><path d="M474 829h12l-6 10Z" fill="currentColor"/></g>
+  <g class="blue"><path d="M692 799V808q0 10 -10 10H490q-10 0 -10 10V833" class="line"/><path d="M474 829h12l-6 10Z" fill="currentColor"/></g>
+  <g class="green"><path d="M93 70H48q-15 0 -15 15V727q0 15 15 15H62" class="line return"/><path d="M58 736v12l11 -6Z" fill="currentColor"/><g transform="translate(33 406) rotate(-90)"><rect class="page" x="-71.4" y="-14" width="142.8" height="28" rx="10"/><text x="0" y="6" class="tag" font-size="17" >Host snapshot</text></g></g>
+  <g class="ink"><rect class="box" x="95" y="26" width="770" height="88" rx="34"/><circle class="well" cx="141" cy="70" r="27"/><use xlink:href="#doc" transform="translate(124 53) scale(0.71)"/><text x="511" y="66" class="main" font-size="25" >Inspect the host transcript</text><text x="511" y="92" class="body" font-size="19" >Replays, joined turns, retries and edits may change the visible history.</text></g>
+  <g class="green"><rect class="box" x="95" y="158" width="770" height="88" rx="16"/><circle class="well" cx="141" cy="202" r="27"/><use xlink:href="#join" transform="translate(124 185) scale(0.71)"/><text x="511" y="198" class="title" font-size="23" >Align occurrences</text><text x="511" y="224" class="body" font-size="19" >Match the prefix, then find ordered anchors in the remaining rows.</text></g>
+  <g class="violet"><rect class="box" x="128" y="290" width="704" height="88" rx="16"/><circle class="well" cx="174" cy="334" r="27"/><use xlink:href="#search" transform="translate(157 317) scale(0.71)"/><text x="511" y="330" class="title" font-size="23" >Classify joins and retries</text><text x="511" y="356" class="body" font-size="19" >Retain a marked copy when provenance is uncertain.</text></g>
+  <g class="green"><rect class="box" x="72" y="422" width="392" height="88" rx="16"/><circle class="well" cx="118" cy="466" r="27"/><use xlink:href="#db" transform="translate(101 449) scale(0.71)"/><text x="299" y="462" class="title" font-size="23" >Raw occurrences</text><text x="299" y="488" class="body" font-size="18.4" >Hash and append raw rows.</text></g>
+  <g class="blue"><rect class="box" x="496" y="422" width="392" height="88" rx="16"/><circle class="well" cx="542" cy="466" r="27"/><use xlink:href="#list" transform="translate(525 449) scale(0.71)"/><text x="723" y="462" class="title" font-size="23" >Active projection</text><text x="723" y="488" class="body" font-size="16.7" >Track lifecycle and acknowledgments.</text></g>
+  <g class="green"><rect class="box" x="95" y="554" width="770" height="88" rx="16"/><circle class="well" cx="141" cy="598" r="27"/><use xlink:href="#graph" transform="translate(124 581) scale(0.71)"/><text x="511" y="594" class="title" font-size="23" >Build the SQLite summary graph</text><text x="511" y="620" class="body" font-size="19" >Keep links from each summary to the underlying occurrences.</text></g>
+  <g class="green"><rect class="box" x="72" y="686" width="392" height="112" rx="16"/><circle class="well" cx="118" cy="742" r="27"/><use xlink:href="#eye" transform="translate(101 725) scale(0.71)"/><text x="299" y="726" class="title" font-size="23" >Coverage audit</text><text x="299" y="752" class="body" font-size="19" >Compare active rows and hashes</text><text x="299" y="776" class="body" font-size="18.5" >with the authoritative transcript.</text></g>
+  <g class="blue"><rect class="box" x="496" y="686" width="392" height="112" rx="16"/><circle class="well" cx="542" cy="742" r="27"/><use xlink:href="#search" transform="translate(525 725) scale(0.71)"/><text x="723" y="726" class="title" font-size="23" >Graph audit</text><text x="723" y="752" class="body" font-size="19" >Verify summary edges against</text><text x="723" y="776" class="body" font-size="19" >the expanded occurrences.</text></g>
+  <g class="ink"><rect class="box" x="162" y="842" width="636" height="68" rx="34"/><circle class="well" cx="208" cy="876" r="27"/><use xlink:href="#check" transform="translate(191 859) scale(0.71)"/><text x="511" y="884" class="main" font-size="25" >Report both checks and the final verdict</text></g>
+</svg>
