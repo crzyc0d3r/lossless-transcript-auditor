@@ -1,0 +1,3 @@
+# Zero third-party runtime dependencies required.
+# lossless-transcript-auditor runs solely on the Python 3.9+ standard library
+# (sqlite3, hashlib, unicodedata, urllib.request, re, json, unittest).
