@@ -1008,6 +1008,8 @@ class OccurrenceStore:
             raise ValueError("fanout must be >= 2")
         if active_tail_keep < 0:
             raise ValueError("active_tail_keep must be >= 0")
+        if max_levels < 1:
+            raise ValueError("max_levels must be >= 1")
 
         with self.conn:
             ack_epoch = self._ensure_session(session_id)

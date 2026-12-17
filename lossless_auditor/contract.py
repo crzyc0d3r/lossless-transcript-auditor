@@ -17,6 +17,7 @@ from dataclasses import dataclass, field
 from datetime import datetime, timezone
 import hashlib
 import json
+import math
 from typing import Any, Optional, Sequence
 import unicodedata
 
@@ -173,7 +174,8 @@ def _parse_timestamp_value(ts: Optional[str]) -> Optional[float]:
     if not raw:
         return None
     try:
-        return float(raw)
+        val = float(raw)
+        return val if math.isfinite(val) else None
     except ValueError:
         pass
     iso_candidate = raw[:-1] + "+00:00" if raw.endswith("Z") else raw

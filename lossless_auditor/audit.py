@@ -300,6 +300,7 @@ class ReconciliationAuditor:
             FROM active_projection p
             LEFT JOIN occurrences o ON o.occurrence_uid = p.occurrence_uid
             WHERE p.session_id = ? AND p.is_active = 1 AND o.occurrence_uid IS NULL
+            ORDER BY p.active_position ASC, p.occurrence_uid ASC
             """,
             (session_id,),
         ).fetchall()
